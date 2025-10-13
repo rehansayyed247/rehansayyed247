@@ -54,7 +54,7 @@
 ### 🌐 Connect with Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sayyed-rehan" target="_blank">
+  <a href="https://www.linkedin.com/in/sayyed-rehan" target="blank">
     <img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:rehansayyed247@gmail.com">
