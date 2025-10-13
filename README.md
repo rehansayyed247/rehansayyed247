@@ -1,27 +1,80 @@
-# Hi there, I'm Rehan Sayyed👋
+![Banner](https://i.imgur.com/4M7DG1K.png)  
+<!-- ↑ Replace with your own banner (optional) -->
 
-🚀 **DevOps Engineer | Helping teams deploy faster and scale infrastructure through efficient CICD automation | Docker | Kubernetes | Ansible | Bash & Python Scripting | Cloud Optimization**
+<h1 align="center">Hi 👋, I'm Rehan Sayyed</h1>
+<h3 align="center">DevOps Engineer | Accelerating deployments & scaling infrastructure via CI/CD automation</h3>
 
-### 💡 About Me
-- 🔭 Currently working on **automating deployments using CICD and IaC best practice with tools like GitHub Actions and Terraform**
-- 🌱 Learning **Kubernetes and advanced AWS architecture**
-- 🧰 Technology Stack: `AWS` · `Docker` · `Terraform` · `GitHub Actions` · `Jenkins` · `Python` · `Bash` · `Kubernetes` · `Ansible`
-- 💬 Ask me about **CI/CD, AWS, DevOps automation, Infrastructure as Code or Containerization**
-- ⚡ Fun fact: I love turning complex deployment pipelines into one-click workflows.
+---
 
-### 📊 GitHub Stats
-![Rehan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rehansayyed247&show_icons=true&theme=radical)
+### 🚀 About Me
+- 💡 Passionate about automating cloud infrastructure and deployments  
+- 🧰 Skilled in **Docker, Kubernetes, Ansible, Terraform, GitHub Actions, Jenkins**  
+- 🐧 Comfortable with **Linux, Bash & Python scripting**  
+- ☁️ Experienced in **AWS Cloud Optimization** and cost-efficient infrastructure design  
+- 🎯 Always exploring new ways to improve DevOps workflows
 
-### 🧠 Tech Stack
+---
+
+### 🛠️ Tech Stack & Tools
+
 | Category | Tools |
 |-----------|--------|
-| Cloud | AWS, Azure |
-| IaC | Terraform |
-| Containers | Docker, Kubernetes |
-| CI/CD | GitHub Actions, Jenkins |
-| Scripting | Bash, Python |
-| Configuration Management | Ansible |
+| **Cloud** | AWS, Azure |
+| **Containers & Orchestration** | Docker, Kubernetes |
+| **IaC / Automation** | Terraform, Ansible |
+| **CI/CD** | GitHub Actions, Jenkins |
+| **Scripting** | Bash, Python |
+| **Monitoring** | Prometheus, Grafana |
+
+---
+
+### 🧩 Featured Projects
+
+- 🧠 **BAAMR (BARDS Advanced Analytical Methodologies)** — R-based analytics automation with CI/CD  
+- 🧰 **Immutables Table Utility (IMTABUT)** — Automated document conversion pipeline on AWS  
+- ☁️ **GIMAS (Global Imaging Management & Archive System)** — Medical data archival and retrieval system using AWS  
+- ⚙️ **SBAT (Study Build Automation Tool)** — Streamlined study deployment using GitHub Actions and Lambda
+
+---
+
+### 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rehansayyed&show_icons=true&theme=radical" alt="Rehan's GitHub stats" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rehansayyed&layout=compact&theme=radical" alt="Top Languages" height="160"/>
+</p>
+
+---
+
+### 🧠 Tech Badges
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326ce5?logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?logo=terraform&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ansible-EE0000?logo=ansible&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?logo=amazon-aws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
+</p>
+
+---
 
 ### 🌐 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sayyed-rehan)
-[![Portfolio](https://img.shields.io/badge/Portfolio-black?logo=githubpages&logoColor=white)](https://drive.google.com/file/d/1kT6g4HW3gsMucml5s6Wph4FRhnw0Pkl7/view?usp=drive_link)
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/rehansayyed" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:your.email@example.com">
+    <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/rehansayyed">
+    <img src="https://img.shields.io/badge/GitHub-black?logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+> 💬 *"Helping teams deploy faster and scale smarter through efficient CI/CD automation."*
+
