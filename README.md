@@ -2,16 +2,16 @@
 <!-- ↑ Replace with your own banner (optional) -->
 
 <h1 align="center">Hi 👋, I'm Rehan Sayyed</h1>
-<h3 align="center">DevOps Engineer | Accelerating deployments & scaling infrastructure via CI/CD automation</h3>
+<h3 align="center">DevOps Engineer</h3>
 
 ---
 
 ### 🚀 About Me
-- 💡 Passionate about automating cloud infrastructure and deployments  
+- 💡 Passionate about automating cloud infrastructure and deployments using IaC and CICD best practice using tools like GitHub Actions and Terraform.  
 - 🧰 Skilled in **Docker, Kubernetes, Ansible, Terraform, GitHub Actions, Jenkins**  
 - 🐧 Comfortable with **Linux, Bash & Python scripting**  
 - ☁️ Experienced in **AWS Cloud Optimization** and cost-efficient infrastructure design  
-- 🎯 Always exploring new ways to improve DevOps workflows
+- 🎯 Always exploring new ways to improve DevSecOps workflows
 
 ---
 
@@ -40,8 +40,8 @@
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rehansayyed&show_icons=true&theme=radical" alt="Rehan's GitHub stats" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rehansayyed&layout=compact&theme=radical" alt="Top Languages" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=rehansayyed247&show_icons=true&theme=radical" alt="Rehan's GitHub stats" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rehansayyed247&layout=compact&theme=radical" alt="Top Languages" height="160"/>
 </p>
 
 ---
