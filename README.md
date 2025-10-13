@@ -67,5 +67,8 @@
 
 ---
 
-> 💬 *"Helping teams deploy faster and scale smarter through efficient CI/CD automation."*
+💡 *"Helping teams deploy faster and scale smarter through efficient CI/CD automation."*
+
+![Profile Views](https://komarev.com/ghpvc/?username=rehansayyed247&color=brightgreen)
+[![GitHub followers](https://img.shields.io/github/followers/yourusername?label=Follow&style=social)](https://github.com/rehansayyed247)
 
