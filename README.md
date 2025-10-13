@@ -28,10 +28,11 @@
 ### 🧩 Key Projects
 
 - **BAAMR (BARDS Advanced Analytical Methodologies)**
-- **Immutables Table Utility (IMTABUT)**
-- **GIMAS (Global Imaging Management & Archive System)**
+- **IMTABUT (Immutables Table Utility)**
 - **SBATUI (Study Build Automation Tool - UI)**
 - **EX2 (External Partner and External Collaboration)**
+- **SDTMDSS (SDTM Data Standards System)**
+- **GIMAS (Global Imaging Management & Archive System)**
 
 ---
 
