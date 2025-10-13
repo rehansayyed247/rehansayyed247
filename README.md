@@ -71,8 +71,8 @@
 
 💡 *"Building the future, one deployment at a time."*
 
-![Profile Views](https://komarev.com/ghpvc/?username=yourusername&color=brightgreen)  
-[![GitHub followers](https://img.shields.io/github/followers/yourusername?label=Follow&style=social)](https://github.com/yourusername)
+![Profile Views](https://komarev.com/ghpvc/?username=rehansayyed247&color=brightgreen)  
+[![GitHub followers](https://img.shields.io/github/followers/rehansayyed247?label=Follow&style=social)](https://github.com/rehansayyed247)
 
 </div>
 
