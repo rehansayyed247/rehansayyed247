@@ -1,4 +1,4 @@
-![Banner](https://i.imgur.com/4M7DG1K.png)  
+![Banner]([https://i.imgur.com/4M7DG1K.png](https://drive.google.com/file/d/1m3f1mt8d_PdArteb4QwA-kErM8x4_Bl9/view?usp=drive_link))  
 <!-- ↑ Replace with your own banner (optional) -->
 
 <h1 align="center">Hi 👋, I'm Rehan Sayyed</h1>
@@ -30,10 +30,10 @@
 
 ### 🧩 Featured Projects
 
-- 🧠 **BAAMR (BARDS Advanced Analytical Methodologies)** — R-based analytics automation with CI/CD  
-- 🧰 **Immutables Table Utility (IMTABUT)** — Automated document conversion pipeline on AWS  
-- ☁️ **GIMAS (Global Imaging Management & Archive System)** — Medical data archival and retrieval system using AWS  
-- ⚙️ **SBAT (Study Build Automation Tool)** — Streamlined study deployment using GitHub Actions and Lambda
+- 🧠 **BAAMR (BARDS Advanced Analytical Methodologies)**
+- 🧰 **Immutables Table Utility (IMTABUT)**
+- ☁️ **GIMAS (Global Imaging Management & Archive System)**
+- ⚙️ **SBATUI (Study Build Automation Tool - UI)**
 
 ---
 
@@ -49,6 +49,8 @@
 ### 🧠 Tech Badges
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Kubernetes-326ce5?logo=kubernetes&logoColor=white" />
   <img src="https://img.shields.io/badge/Terraform-7B42BC?logo=terraform&logoColor=white" />
@@ -63,13 +65,13 @@
 ### 🌐 Connect with Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rehansayyed" target="_blank">
+  <a href="https://www.linkedin.com/in/sayyed-rehan" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:rehansayyed247@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" />
   </a>
-  <a href="https://github.com/rehansayyed">
+  <a href="https://github.com/rehansayyed247">
     <img src="https://img.shields.io/badge/GitHub-black?logo=github&logoColor=white" />
   </a>
 </p>
