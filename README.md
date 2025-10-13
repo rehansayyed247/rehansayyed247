@@ -1,4 +1,4 @@
-![Banner]([https://i.imgur.com/4M7DG1K.png](https://drive.google.com/file/d/1m3f1mt8d_PdArteb4QwA-kErM8x4_Bl9/view?usp=drive_link))  
+![Banner]([https://drive.google.com/file/d/1m3f1mt8d_PdArteb4QwA-kErM8x4_Bl9/view?usp=drive_link])  
 <!-- ↑ Replace with your own banner (optional) -->
 
 <h1 align="center">Hi 👋, I'm Rehan Sayyed</h1>
