@@ -66,10 +66,13 @@
 </p>
 
 ---
-<p align="center">
-💡 *"Helping teams deploy faster and scale smarter through efficient CI/CD automation."*
-<a href="![Profile Views](https://komarev.com/ghpvc/?username=rehansayyed247&color=brightgreen)">
-<a href="[![GitHub followers](https://img.shields.io/github/followers/yourusername?label=Follow&style=social)](https://github.com/rehansayyed247)">
-</p>
 
+<div align="center">
+
+💡 *"Building the future, one deployment at a time."*
+
+![Profile Views](https://komarev.com/ghpvc/?username=yourusername&color=brightgreen)  
+[![GitHub followers](https://img.shields.io/github/followers/yourusername?label=Follow&style=social)](https://github.com/yourusername)
+
+</div>
 
