@@ -1,6 +1,3 @@
-![Banner]([https://drive.google.com/file/d/1m3f1mt8d_PdArteb4QwA-kErM8x4_Bl9/view?usp=drive_link])  
-<!-- ↑ Replace with your own banner (optional) -->
-
 <h1 align="center">Hi 👋, I'm Rehan Sayyed</h1>
 <h3 align="center">DevOps Engineer</h3>
 
