@@ -41,10 +41,8 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rehansayyed247&layout=compact&theme=radical" alt="Top Languages" height="160"/>
 </p>
 
-## 🏆 GitHub Activity
-![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=rehansayyed247&theme=react-dark&area=true)
+![GitHub Activity Graph](https://github-activity-graph.vercel.app/graph?username=rehansayyed247&theme=react-dark&area=true)
 
-## 🏆 GitHub Trophies
 ![trophy](https://github-profile-trophy.vercel.app/?username=rehansayyed247&theme=darkhub&margin-w=15&margin-h=15)
 
 ---
