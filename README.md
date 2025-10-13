@@ -55,19 +55,20 @@
 
 ---
 
-### 🌐 Connect with Me
+💌 **Connect with me:**  
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sayyed-rehan" target="blank">
-    <img src="[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sayyed-rehan) Connect" />
-  </a>
-  <a href="mailto:rehansayyed247@gmail.com">
-    <img src="[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](https://mail.google.com/mail/u/0/#inbox?compose=new)" />
-  </a>
-  <a href="https://github.com/rehansayyed247">
-    <img src="[![GitHub](https://img.shields.io/badge/GitHub-black?logo=github&logoColor=white)](https://github.com/rehansayyed247)" />
-    <img src="" />
-  </a>
+<a href="https://www.linkedin.com/in/sayyed-rehan" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+&nbsp;&nbsp;
+<a href="mailto:rehansayyed247@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email" />
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/rehansayyed247" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-black?logo=github&logoColor=white" alt="GitHub" />
+</a>
 </p>
 
 ---
