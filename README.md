@@ -176,9 +176,17 @@ certifications:
 ## 💼 Work Experience Summary
 
 ```
+🏢 MSD (Merck Sharp & Dohme)
+└── Senior DevSecOps Engineer  (Sep 2026 – Present)
+    └── Domino Data Lab
+        ├── Enterprise AI/ML platform operations on Amazon EKS
+        ├── Kubernetes platform, Helm releases, and workload enablement
+        ├── Terraform-based infrastructure and CI/CD automation
+        ├── Secure container delivery, IAM, and Secrets Manager integration
+        └── Monitoring, alerting, and reliability operations
+
 🏢 HCLTech, Pune
-├── Senior DevSecOps Engineer  (Nov 2025 – Present)
-│   ├── Domino Data Lab → Enterprise AI/ML platform on Amazon EKS
+├── Senior DevSecOps Engineer  (Nov 2025 – Aug 2026)
 │   ├── iRAP      → Kubernetes + AI/GPT platform infrastructure
 │   ├── CRDSRS    → Clinical data sharing on AWS (Terraform + Lambda)
 │   ├── IMTABUT   → Multi-env IaC + .NET/Python CI/CD
