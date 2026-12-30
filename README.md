@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Rehan Sayyed
 
-### 🚀 Senior DevSecOps Engineer | Cloud Infrastructure | CI/CD | Kubernetes | AWS
+### 🚀 Specialist, Infrastructure Engineer | Kubernetes Platform Engineering | DevSecOps | AWS
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rehansayyed)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rehansayyed247)
@@ -17,14 +17,17 @@
 
 ```yaml
 name         : Rehan Sayyed
-role         : Senior DevSecOps Engineer
-experience   : 4+ Years
+role         : Specialist, Infrastructure Engineer
+experience   : 5+ Years
 location     : Pune, Maharashtra, India
-current_org  : HCLTech
+current_org  : MSD (Merck Sharp & Dohme)
 focus_areas  :
+  - Platform Engineering
   - Cloud Infrastructure Automation (AWS + Terraform)
   - Secure CI/CD Pipeline Engineering
   - Kubernetes & Container Orchestration
+  - Enterprise AI/ML Platform Engineering
+  - Domino Data Lab Operations & Enablement
   - DevSecOps Best Practices
   - AI-Integrated Platform Architecture
 certifications:
@@ -61,6 +64,11 @@ certifications:
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![Dynatrace](https://img.shields.io/badge/Dynatrace-1496FF?style=for-the-badge&logo=dynatrace&logoColor=white)
 
+### 🧠 AI/ML Platform
+![Domino Data Lab](https://img.shields.io/badge/Domino_Data_Lab-4D5EFF?style=for-the-badge&logo=databricks&logoColor=white)
+![EKS](https://img.shields.io/badge/Amazon_EKS-FF9900?style=for-the-badge&logo=amazoneks&logoColor=white)
+![Kubeflow](https://img.shields.io/badge/Kubeflow-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+
 ### 💻 Scripting & Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
@@ -74,6 +82,19 @@ certifications:
 ---
 
 ## 🏗️ Key Projects
+
+### 🧠 Domino Data Lab Platform
+> *Enterprise AI/ML development platform for data science teams*
+
+- Operated and maintained the **Domino Data Lab** platform on **Amazon EKS**, providing scalable compute for notebooks, model development, data science workloads, and collaboration
+- Designed and supported Kubernetes infrastructure for Domino application services, workload isolation, resource scheduling, and environment consistency across teams
+- Automated platform configuration and application deployments using **Terraform**, **Helm**, **Docker**, and **CI/CD pipelines**
+- Built secure container delivery workflows with image scanning, private registries, Secrets Manager integration, Kubernetes RBAC, and IAM least-privilege access
+- Enabled reliable observability and operations through centralized logging, metrics, dashboards, alerts, and proactive health monitoring
+- Supported Domino environments and integrations with AWS services, internal tooling, data platforms, and shared enterprise infrastructure
+- **Stack:** `Domino Data Lab` `Amazon EKS` `Kubernetes` `Helm` `Docker` `Terraform` `GitHub Actions` `AWS IAM` `Secrets Manager` `Prometheus` `Grafana`
+
+---
 
 ### 🤖 iRAP — Intelligent Research Authoring Portal
 > *AI-powered Kubernetes platform with GPT model integration*
@@ -157,6 +178,7 @@ certifications:
 ```
 🏢 HCLTech, Pune
 ├── Senior DevSecOps Engineer  (Nov 2025 – Present)
+│   ├── Domino Data Lab → Enterprise AI/ML platform on Amazon EKS
 │   ├── iRAP      → Kubernetes + AI/GPT platform infrastructure
 │   ├── CRDSRS    → Clinical data sharing on AWS (Terraform + Lambda)
 │   ├── IMTABUT   → Multi-env IaC + .NET/Python CI/CD
